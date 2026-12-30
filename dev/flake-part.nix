@@ -31,7 +31,7 @@
         }
       ];
       packages = [
-        pkgs.go_1_26
+        pkgs.go_1_27
         pkgs.gopls
         pkgs.golangci-lint
       ];
